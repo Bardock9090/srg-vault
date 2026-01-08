@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-label="Logotipo Sweet Rice Gang">
+  <rect width="64" height="64" rx="12" fill="#1F1F1F"/>
+  <ellipse cx="32" cy="32" rx="16" ry="24" fill="#5B5BE1"/>
+  <ellipse cx="32" cy="32" rx="12" ry="18" fill="#1F1F1F"/>
+</svg>
